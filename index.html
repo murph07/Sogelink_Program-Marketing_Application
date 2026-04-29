@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parichit Sharma · Candidature Program Marketing Manager · Sogelink</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-dark:            #050505;
+  --surface-dark:       rgba(255,255,255,0.04);
+  --highlight-dark:     rgba(255,255,255,0.06);
+  --border-dark:        rgba(255,255,255,0.10);
+  --border-strong-dark: rgba(255,255,255,0.18);
+  --text-dark:          #f5f5f5;
+  --text-dark-subtle:   rgba(255,255,255,0.62);
+  --text-dark-faint:    rgba(255,255,255,0.38);
+  --dot-dark:           rgba(250,250,250,0.07);
+
+  --bg-light:           #f5f7fb;
+  --surface-light:      rgba(245,249,255,0.55);
+  --highlight-light:    #ffffff;
+  --border-light:       rgba(0,76,153,0.12);
+  --border-strong-light:rgba(0,76,153,0.22);
+  --text-light:         #0a1a2e;
+  --text-light-subtle:  #3d5878;
+  --text-light-faint:   #6b82a1;
+  --dot-light:          rgba(0,76,153,0.12);
+
+  --blue-50:   #e2efff;
+  --blue-100:  #bddcff;
+  --blue-200:  #8bc2ff;
+  --blue-300:  #60a5fa;
+  --blue-400:  #2c7de0;
+  --blue:      #0071e3;
+  --blue-hover:#0077ed;
+  --blue-600:  #0056b3;
+  --blue-700:  #004a99;
+  --blue-800:  #002b66;
+
+  --shadow-premium: 0 12px 40px -16px rgba(0,86,179,0.35), 0 2px 8px -4px rgba(0,31,74,0.2);
+
+  --s-1:8px; --s-2:16px; --s-3:24px; --s-4:32px;
+  --s-5:40px; --s-6:48px; --s-7:56px; --s-8:64px;
+  --s-9:72px; --s-10:80px; --s-11:96px; --s-12:112px;
+
+  --radius-sm:   16px;
+  --radius-md:   24px;
+  --radius-pill: 980px;
+  --max-w: 1100px;
+}
+html[data-theme="light"] {
+  --bg-dark:            var(--bg-light);
+  --surface-dark:       var(--surface-light);
+  --highlight-dark:     var(--highlight-light);
+  --border-dark:        var(--border-light);
+  --border-strong-dark: var(--border-strong-light);
+  --text-dark:          var(--text-light);
+  --text-dark-subtle:   var(--text-light-subtle);
+  --text-dark-faint:    var(--text-light-faint);
+  --dot-dark:           var(--dot-light);
+}
+
+*,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body {
+  font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  font-feature-settings:"cv02","cv03","cv04","cv11","ss01";
+  font-variant-numeric:tabular-nums;
+  -webkit-font-smoothing:antialiased;
+  background:var(--bg-dark);
+  color:var(--text-dark);
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+body::before {
+  content:"";position:fixed;inset:0;z-index:-20;
+  background-color:var(--bg-dark);
+  background-image:
+    radial-gradient(ellipse 70% 90% at 15% -10%, rgba(0,113,227,0.16), transparent 62%),
+    radial-gradient(ellipse 50% 70% at 90% -20%, rgba(44,125,224,0.10), transparent 70%),
+    radial-gradient(ellipse 60% 50% at 50% 110%, rgba(0,86,179,0.12), transparent 70%);
+  pointer-events:none;
+}
+body::after {
+  content:"";position:fixed;inset:0;z-index:-10;opacity:0.55;
+  background-image:
+    radial-gradient(circle at 25% 25%, var(--dot-dark) 0.65px, transparent 1px),
+    radial-gradient(circle at 75% 75%, var(--dot-dark) 0.65px, transparent 1px);
+  background-size:14px 14px;
+  pointer-events:none;
+}
+.grain {
+  position:fixed;inset:0;z-index:-5;pointer-events:none;
+  opacity:0.035;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+html[data-theme="light"] .grain { opacity:0.05; mix-blend-mode:multiply; }
+
+.scroll-progress {
+  position:fixed;top:0;left:0;height:2px;width:0%;
+  background:linear-gradient(90deg,var(--blue-200),var(--blue),var(--blue-700));
+  z-index:10000;transition:width 0.08s linear;
+  box-shadow:0 0 10px rgba(0,113,227,0.5);
+}
+
+/* Nav */
+.nav-pill {
+  position:fixed;top:20px;left:50%;transform:translateX(-50%);
+  z-index:9999;
+  display:flex;align-items:center;gap:var(--s-5);
+  padding:0 var(--s-4);height:44px;
+  background:rgba(5,5,5,0.76);
+  backdrop-filter:saturate(180%) blur(20px);
+  -webkit-backdrop-filter:saturate(180%) blur(20px);
+  border:1px solid var(--border-dark);
+  border-radius:var(--radius-pill);
+  white-space:nowrap;
+}
+html[data-theme="light"] .nav-pill { background:rgba(245,247,251,0.86); }
+.nav-brand { font-size:14px;font-weight:600;color:var(--text-dark);text-decoration:none; }
+.nav-links { display:flex;gap:var(--s-4);list-style:none; }
+.nav-links a {
+  font-size:13px;font-weight:500;color:var(--text-dark);
+  text-decoration:none;opacity:0.55;transition:opacity 0.2s;
+}
+.nav-links a:hover,.nav-links a.is-active { opacity:1; }
+
+/* Accent */
+.accent {
+  background:linear-gradient(135deg,var(--blue-200) 0%,var(--blue) 60%,var(--blue-700) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+html[data-theme="light"] .accent {
+  background:linear-gradient(135deg,var(--blue-700) 0%,var(--blue) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+
+.container { max-width:var(--max-w);margin:0 auto;padding:0 var(--s-4); }
+
+/* Hero — tighter */
+.hero {
+  min-height:100vh;display:flex;align-items:center;justify-content:center;
+  padding:100px var(--s-4) var(--s-8);text-align:center;
+}
+.hero-inner { max-width:860px;width:100%; }
+.hero-eyebrow {
+  display:inline-flex;align-items:center;gap:var(--s-2);
+  margin-bottom:var(--s-3);
+  padding:6px 18px;
+  border:1px solid rgba(139,194,255,0.3);
+  border-radius:var(--radius-pill);
+  font-size:11px;font-weight:500;letter-spacing:0.35em;text-transform:uppercase;
+  color:var(--blue-200);
+}
+html[data-theme="light"] .hero-eyebrow { border-color:rgba(0,113,227,0.25);color:var(--blue-600); }
+.hero-eyebrow-dot {
+  width:5px;height:5px;border-radius:50%;
+  background:var(--blue-300);
+  box-shadow:0 0 0 3px rgba(0,113,227,0.18);
+  flex-shrink:0;
+}
+.hero h1 {
+  font-size:clamp(2.5rem,5.6vw,4rem);
+  font-weight:600;letter-spacing:-0.025em;line-height:1.02;
+  margin-bottom:var(--s-4);
+  max-width:18ch;margin-left:auto;margin-right:auto;
+}
+.hero-cta {
+  display:flex;align-items:center;justify-content:center;gap:var(--s-3);
+  flex-wrap:wrap;margin-bottom:var(--s-7);
+}
+.btn-primary {
+  display:inline-block;background:var(--blue);color:#fff;
+  padding:11px 24px;border-radius:var(--radius-pill);
+  font-size:15px;font-weight:500;text-decoration:none;
+  transition:background 0.2s;border:none;cursor:pointer;
+}
+.btn-primary:hover { background:var(--blue-hover); }
+.btn-outline {
+  display:inline-block;background:var(--surface-dark);color:var(--text-dark-subtle);
+  padding:10px 20px;border-radius:var(--radius-pill);
+  font-size:14px;font-weight:500;text-decoration:none;
+  border:1px solid var(--border-dark);cursor:pointer;
+  transition:border-color 0.2s,color 0.2s;
+}
+.btn-outline:hover { border-color:var(--border-strong-dark);color:var(--text-dark); }
+
+/* Capability cards */
+.cap-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-3); }
+.cap-card {
+  background:var(--surface-dark);border:1px solid var(--border-dark);
+  border-radius:var(--radius-md);padding:var(--s-4) var(--s-4);text-align:left;cursor:default;
+  transition:border-color 0.25s,box-shadow 0.25s;position:relative;overflow:hidden;
+}
+.cap-card::before {
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle 140px at var(--spot-x,50%) var(--spot-y,50%),rgba(0,113,227,0.14),transparent);
+  opacity:0;transition:opacity 0.3s;pointer-events:none;
+}
+.cap-card:hover::before { opacity:1; }
+.cap-card:hover { border-color:rgba(0,113,227,0.30);box-shadow:var(--shadow-premium); }
+.cap-idx { font-size:10px;font-weight:500;letter-spacing:0.35em;text-transform:uppercase;color:var(--blue-200);margin-bottom:var(--s-1);display:block; }
+.cap-label { font-size:13px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-dark);margin-bottom:var(--s-1); }
+.cap-body { font-size:13px;font-weight:400;line-height:1.55;color:var(--text-dark-subtle); }
+
+/* Ornament — compact */
+.ornament {
+  display:flex;align-items:center;justify-content:center;gap:var(--s-4);
+  padding:var(--s-4) var(--s-4);opacity:0.5;
+}
+.ornament__line { flex:1;max-width:60px;height:1px;background:var(--border-dark); }
+.ornament__dot { width:4px;height:4px;border-radius:50%;background:var(--blue-300); }
+
+/* Section base — tighter padding */
+section { padding:var(--s-8) var(--s-4); }
+.section-header { text-align:center;margin-bottom:var(--s-7); }
+.section-heading {
+  font-size:clamp(1.875rem,3.6vw,2.75rem);
+  font-weight:600;letter-spacing:-0.015em;
+  color:var(--text-dark);text-align:center;
+}
+
+/* Research grid */
+.research-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-3); }
+.finding-card {
+  background:var(--surface-dark);border:1px solid var(--border-dark);
+  border-radius:var(--radius-md);padding:var(--s-5) var(--s-4);
+  min-height:220px;display:flex;flex-direction:column;gap:var(--s-2);
+  position:relative;overflow:hidden;cursor:default;
+  transition:border-color 0.25s,box-shadow 0.25s;
+}
+.finding-card::before {
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle 160px at var(--spot-x,50%) var(--spot-y,50%),rgba(0,113,227,0.12),transparent);
+  opacity:0;transition:opacity 0.3s;pointer-events:none;
+}
+.finding-card:hover::before { opacity:1; }
+.finding-card:hover { border-color:rgba(0,113,227,0.30);box-shadow:var(--shadow-premium); }
+.finding-idx { font-size:10px;font-weight:500;letter-spacing:0.35em;text-transform:uppercase;color:var(--blue-200); }
+.finding-title { font-size:16px;font-weight:600;letter-spacing:-0.005em;color:var(--text-dark);line-height:1.3; }
+.finding-body { font-size:13px;font-weight:400;line-height:1.6;color:var(--text-dark-subtle);margin-top:auto; }
+
+/* Competition section */
+.comp-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-3);margin-bottom:var(--s-5); }
+.comp-card {
+  background:var(--surface-dark);border:1px solid var(--border-dark);
+  border-radius:var(--radius-md);padding:var(--s-4);
+  transition:border-color 0.25s,box-shadow 0.25s;
+  position:relative;overflow:hidden;cursor:default;
+}
+.comp-card::before {
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle 140px at var(--spot-x,50%) var(--spot-y,50%),rgba(0,113,227,0.14),transparent);
+  opacity:0;transition:opacity 0.3s;pointer-events:none;
+}
+.comp-card:hover::before { opacity:1; }
+.comp-card:hover { border-color:rgba(0,113,227,0.30);box-shadow:var(--shadow-premium); }
+.comp-name { font-size:13px;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;color:var(--text-dark);margin-bottom:var(--s-1); }
+.comp-pos { font-size:12px;font-weight:500;color:var(--blue-200);margin-bottom:var(--s-2); }
+.comp-body { font-size:13px;font-weight:400;line-height:1.55;color:var(--text-dark-subtle); }
+.comp-gap {
+  background:var(--surface-dark);border:1px solid rgba(0,113,227,0.22);
+  border-radius:var(--radius-md);padding:var(--s-4) var(--s-5);
+  text-align:center;
+}
+.comp-gap-label { font-size:11px;font-weight:500;letter-spacing:0.35em;text-transform:uppercase;color:var(--blue-200);margin-bottom:var(--s-1);display:block; }
+.comp-gap-text { font-size:14px;font-weight:400;line-height:1.6;color:var(--text-dark-subtle);max-width:700px;margin:0 auto; }
+
+/* Work section — 4 items */
+.case-list { display:flex;flex-direction:column; }
+.case-item {
+  display:grid;grid-template-columns:1fr auto;gap:var(--s-7);align-items:start;
+  padding:var(--s-5) 0;
+  border-bottom:1px solid var(--border-dark);
+}
+.case-item:first-child { border-top:1px solid var(--border-dark); }
+.case-title { font-size:clamp(1.1rem,1.6vw,1.35rem);font-weight:600;letter-spacing:-0.01em;color:var(--text-dark);margin-bottom:var(--s-1); }
+.case-body { font-size:13px;font-weight:400;line-height:1.6;color:var(--text-dark-subtle);margin-bottom:var(--s-2);max-width:520px; }
+.case-meta { font-size:11px;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;color:var(--text-dark-faint); }
+.metrics-block {
+  display:flex;gap:0;flex-shrink:0;
+}
+.metric {
+  text-align:center;
+  padding:var(--s-2) var(--s-4);
+  min-width:110px;
+}
+.metric + .metric {
+  border-left:1px solid var(--border-dark);
+}
+.metric__value {
+  font-size:clamp(1.6rem,2.4vw,2.1rem);font-weight:600;letter-spacing:-0.02em;line-height:1;
+  background:linear-gradient(135deg,var(--blue-200) 0%,var(--blue) 60%,var(--blue-700) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;display:block;
+}
+html[data-theme="light"] .metric__value {
+  background:linear-gradient(135deg,var(--blue-700) 0%,var(--blue) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.metric__label { font-size:11px;font-weight:600;color:var(--text-dark);margin-top:5px;line-height:1.3; }
+.metric__sub { font-size:10px;font-weight:400;color:var(--text-dark-faint);margin-top:2px;line-height:1.3; }
+
+/* Timeline */
+.timeline { display:flex;flex-direction:column; }
+.timeline-item {
+  display:grid;grid-template-columns:180px 1fr;gap:var(--s-4);
+  padding:var(--s-4) 0;border-top:1px solid var(--border-dark);
+}
+.timeline-item:last-child { border-bottom:1px solid var(--border-dark); }
+.tl-date { font-size:11px;font-weight:500;letter-spacing:0.35em;text-transform:uppercase;color:var(--blue-200);padding-top:3px; }
+.tl-role { font-size:16px;font-weight:600;letter-spacing:-0.005em;color:var(--text-dark); }
+.tl-company { font-size:13px;font-weight:400;color:var(--text-dark-subtle);margin-top:2px; }
+.tl-body { font-size:13px;font-weight:400;color:var(--text-dark-faint);margin-top:var(--s-1);line-height:1.5; }
+
+/* Contact */
+#contact { text-align:center;padding:var(--s-8) var(--s-4); }
+.cta-lead { font-size:clamp(1.875rem,3.6vw,2.75rem);font-weight:600;letter-spacing:-0.015em;color:var(--text-dark);line-height:1.1; }
+.cta-rotating-row {
+  margin-top:var(--s-1);
+  height:clamp(2.4rem,4.2vw,3.3rem);
+  position:relative;overflow:hidden;
+}
+.cta-word {
+  font-size:clamp(1.875rem,3.6vw,2.75rem);
+  font-weight:600;letter-spacing:-0.015em;
+  position:absolute;left:0;right:0;text-align:center;
+  background:linear-gradient(135deg,var(--blue-200) 0%,var(--blue) 60%,var(--blue-700) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  transform:translateY(100%);transition:transform 0.5s cubic-bezier(0.33,1,0.68,1),opacity 0.5s;
+  opacity:0;
+}
+html[data-theme="light"] .cta-word {
+  background:linear-gradient(135deg,var(--blue-700) 0%,var(--blue) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.cta-word.is-active { transform:translateY(0);opacity:1; }
+.cta-word.is-past { transform:translateY(-100%);opacity:0; }
+.cta-sub {
+  font-size:14px;font-weight:400;color:var(--text-dark-subtle);
+  margin-top:var(--s-4);max-width:460px;margin-left:auto;margin-right:auto;line-height:1.6;
+}
+.cta-buttons {
+  display:flex;align-items:center;justify-content:center;gap:var(--s-3);
+  flex-wrap:wrap;margin-top:var(--s-6);
+}
+
+/* Footer */
+footer { padding:var(--s-5) var(--s-4);border-top:1px solid var(--border-dark);text-align:center; }
+.footer-row {
+  display:flex;align-items:center;justify-content:center;flex-wrap:wrap;
+  gap:var(--s-2);font-size:13px;color:var(--text-dark-subtle);
+}
+.footer-dot { width:3px;height:3px;border-radius:50%;background:var(--border-strong-dark);flex-shrink:0; }
+.footer-auth { display:flex;align-items:center;gap:var(--s-1); }
+.auth-dot { width:5px;height:5px;border-radius:50%;background:var(--blue-300);box-shadow:0 0 0 3px rgba(0,113,227,0.12);flex-shrink:0; }
+footer a { color:inherit;text-decoration:none; }
+footer a:hover { color:var(--text-dark); }
+
+/* Reveal */
+.reveal { opacity:0;transform:translateY(24px);transition:opacity 0.8s cubic-bezier(0.25,0.46,0.45,0.94),transform 0.8s cubic-bezier(0.25,0.46,0.45,0.94); }
+.reveal.visible { opacity:1;transform:translateY(0); }
+.reveal[data-delay="1"] { transition-delay:0.08s; }
+.reveal[data-delay="2"] { transition-delay:0.16s; }
+.reveal[data-delay="3"] { transition-delay:0.24s; }
+
+/* Responsive */
+@media(max-width:734px){
+  .nav-links { display:none; }
+  .hero h1 { font-size:2.1rem; }
+  .cap-grid { grid-template-columns:1fr; }
+  .research-grid,.comp-grid { grid-template-columns:1fr; }
+  .case-item { grid-template-columns:1fr;gap:var(--s-3); }
+  .metrics-block { flex-direction:row;justify-content:flex-start; }
+  .metric { text-align:left; }
+  .timeline-item { grid-template-columns:1fr;gap:4px; }
+  section { padding:var(--s-6) var(--s-3); }
+}
+@media(min-width:735px) and (max-width:1068px){
+  .hero h1 { font-size:3rem; }
+  .cap-grid { grid-template-columns:1fr 1fr; }
+  .comp-grid { grid-template-columns:1fr 1fr 1fr; }
+}
+
+@media(prefers-reduced-motion:reduce){
+  .reveal { opacity:1;transform:none;transition:none; }
+  .reveal[data-delay] { transition-delay:0s; }
+  .scroll-progress { display:none; }
+  .cta-word { transition:none; }
+  * { animation-duration:0.01ms !important;transition-duration:0.01ms !important; }
+}
+</style>
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<nav class="nav-pill" role="navigation" aria-label="Navigation principale">
+  <a href="#" class="nav-brand">Parichit Sharma</a>
+  <ul class="nav-links">
+    <li><a href="#research">Observations</a></li>
+    <li><a href="#competition">Concurrence</a></li>
+    <li><a href="#work">Réalisations</a></li>
+    <li><a href="#experience">Expérience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow reveal">
+      <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+      Candidature · Program Marketing Manager · Sogelink · Lyon
+    </div>
+    <h1 class="reveal" data-delay="1">
+      Campagnes qui <span class="accent">convertissent.</span>
+    </h1>
+    <div class="hero-cta reveal" data-delay="2">
+      <a href="#work" class="btn-primary">Voir les réalisations ↓</a>
+      <button class="btn-outline" id="themeToggle" aria-label="Changer le thème">
+        <span id="themeLabel">Mode clair</span>
+      </button>
+    </div>
+    <div class="cap-grid">
+      <div class="cap-card reveal" data-delay="1">
+        <span class="cap-idx">01</span>
+        <span class="cap-label">Campagnes multicanales</span>
+        <p class="cap-body">15 tableaux de bord KPI (ROAS, CPA, CTR) sur 6 marchés EMEA. Cycles de décision GTM accélérés de 21 %.</p>
+      </div>
+      <div class="cap-card reveal" data-delay="2">
+        <span class="cap-idx">02</span>
+        <span class="cap-label">Coordination Sales / Produit / CSM</span>
+        <p class="cap-body">Référent marketing sur des comptes Chanel et Prada. 23 lancements produit coordonnés sur 7 mois chez Upfluence.</p>
+      </div>
+      <div class="cap-card reveal" data-delay="3">
+        <span class="cap-idx">03</span>
+        <span class="cap-label">Funnels &amp; CRM</span>
+        <p class="cap-body">Churn réduit de 6 %, activation MQL améliorée de 11,2 % via HubSpot, séquences construites de zéro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ornament" aria-hidden="true"><span class="ornament__line"></span><span class="ornament__dot"></span><span class="ornament__line"></span></div>
+
+<!-- OBSERVATIONS -->
+<section id="research">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2 class="section-heading">Ce que j'ai remarqué chez <span class="accent">Sogelink.</span></h2>
+    </div>
+    <div class="research-grid">
+      <div class="finding-card reveal" data-delay="1">
+        <span class="finding-idx">Observation 01</span>
+        <p class="finding-title">Croissance par acquisitions, marketing à consolider.</p>
+        <p class="finding-body">Geopixel (avr. 2024), Netisys (nov. 2024), nouveau PDG (août 2025). Le Groupe grossit vite par M&A. Ce rôle est la pièce qui manque pour unifier les pratiques marketing sur l'ensemble du périmètre.</p>
+      </div>
+      <div class="finding-card reveal" data-delay="2">
+        <span class="finding-idx">Observation 02</span>
+        <p class="finding-title">Un avantage réglementaire à défendre.</p>
+        <p class="finding-body">DICT.fr domine sur la DT/DICT en France — les concurrents internationaux ne peuvent pas répliquer cette expertise locale. Sans contenu différenciant et funnels bien construits, cet avantage ne se monétise pas.</p>
+      </div>
+      <div class="finding-card reveal" data-delay="3">
+        <span class="finding-idx">Observation 03</span>
+        <p class="finding-title">37 000 clients, expansion internationale.</p>
+        <p class="finding-body">Filiales en Norvège, Pays-Bas, Canada, Suisse. 220 000 utilisateurs en Europe. Le marketing doit maintenant suivre cette expansion avec des funnels adaptés par marché.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ornament" aria-hidden="true"><span class="ornament__line"></span><span class="ornament__dot"></span><span class="ornament__line"></span></div>
+
+<!-- COMPETITION -->
+<section id="competition">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2 class="section-heading">Le <span class="accent">paysage concurrentiel.</span></h2>
+    </div>
+    <div class="comp-grid">
+      <div class="comp-card reveal" data-delay="1">
+        <p class="comp-name">Procore</p>
+        <p class="comp-pos">Leader mondial · USA</p>
+        <p class="comp-body">Fort sur la gestion de projet généraliste, avec une présence forte en Amérique du Nord. Machine marketing anglophone très rodée. Peu adapté à la réglementation française DT/DICT — et ça se voit dans leur contenu.</p>
+      </div>
+      <div class="comp-card reveal" data-delay="2">
+        <p class="comp-name">Nemetschek Group</p>
+        <p class="comp-pos">BIM / CAO · Allemagne</p>
+        <p class="comp-body">Solide sur le BIM et la conception 3D pour les grands comptes européens. Marketing peu agile, contenu très peu localisé en français. Pas de présence sur le marché réglementaire français.</p>
+      </div>
+      <div class="comp-card reveal" data-delay="3">
+        <p class="comp-name">Thinkproject</p>
+        <p class="comp-pos">Gestion du cycle de vie · Allemagne</p>
+        <p class="comp-body">Spécialisé dans la gestion des actifs bâtis pour les grands donneurs d'ordre. Présence marketing limitée en France. Pas de solution sur les obligations réglementaires comme DICT.fr.</p>
+      </div>
+    </div>
+    <div class="comp-gap reveal">
+      <span class="comp-gap-label">Opportunité</span>
+      <p class="comp-gap-text">Procore et Nemetschek ont des équipes marketing bien huilées, mais aucune crédibilité sur la réglementation française. Sogelink a le fond — l'expertise, les clients, la légitimité locale. Ce qui manque, c'est la structuration des funnels et du contenu pour en faire un avantage marketing durable avant que les internationaux ne localisent leur approche.</p>
+    </div>
+  </div>
+</section>
+
+<div class="ornament" aria-hidden="true"><span class="ornament__line"></span><span class="ornament__dot"></span><span class="ornament__line"></span></div>
+
+<!-- RÉALISATIONS — 4 items -->
+<section id="work">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2 class="section-heading">Ce que j'ai <span class="accent">livré.</span></h2>
+    </div>
+    <div class="case-list">
+
+      <!-- 1: Emergence (2025-present) -->
+      <div class="case-item reveal">
+        <div>
+          <h3 class="case-title">GTM playbooks &amp; transformation marketing · SaaS B2B</h3>
+          <p class="case-body">ICP, messaging et stratégie multicanale pour 4 clients SaaS. Audit outils CRM/automation, tableaux de bord sur 8 KPIs acquisition et onboarding.</p>
+          <p class="case-meta">Emergence Software · Paris · 2025–Présent</p>
+        </div>
+        <div class="metrics-block">
+          <div class="metric">
+            <span class="metric__value" data-value="3" data-suffix="×">3×</span>
+            <p class="metric__label">Leads qualifiés</p>
+            <p class="metric__sub">80 → 240/mois</p>
+          </div>
+          <div class="metric">
+            <span class="metric__value" data-value="46" data-suffix="%">46%</span>
+            <p class="metric__label">Temps reporting</p>
+            <p class="metric__sub">Gagné chaque semaine</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2: Global Blue campaigns (2025) -->
+      <div class="case-item reveal">
+        <div>
+          <h3 class="case-title">Campagnes GTM multicanales · 6 marchés EMEA</h3>
+          <p class="case-body">Google Ads, LinkedIn, email et in-product pour 30+ partenaires enterprise. Coordination directe avec Sales et CSM sur des comptes Chanel et Prada.</p>
+          <p class="case-meta">Global Blue · Paris · 2025</p>
+        </div>
+        <div class="metrics-block">
+          <div class="metric">
+            <span class="metric__value" data-value="250" data-prefix="€" data-suffix="K">€250K</span>
+            <p class="metric__label">Revenu additionnel</p>
+            <p class="metric__sub">+24,6 % ROI</p>
+          </div>
+          <div class="metric">
+            <span class="metric__value" data-value="19" data-suffix="%">19%</span>
+            <p class="metric__label">Engagement ABM</p>
+            <p class="metric__sub">Comptes prioritaires</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3: Global Blue nurturing (2025) -->
+      <div class="case-item reveal">
+        <div>
+          <h3 class="case-title">Nurturing lifecycle &amp; onboarding partenaires</h3>
+          <p class="case-body">Parcours persona-based sur 6 marchés EMEA. Rétention partenaires améliorée de 7 % en France, Allemagne et Danemark.</p>
+          <p class="case-meta">Global Blue · Paris · 2025</p>
+        </div>
+        <div class="metrics-block">
+          <div class="metric">
+            <span class="metric__value" data-value="1324">1 324</span>
+            <p class="metric__label">Utilisateurs onboardés</p>
+            <p class="metric__sub">En 3 mois</p>
+          </div>
+          <div class="metric">
+            <span class="metric__value" data-value="3200">3 200</span>
+            <p class="metric__label">Interactions partenaires</p>
+            <p class="metric__sub">6 marchés</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4: Upfluence (2024) -->
+      <div class="case-item reveal">
+        <div>
+          <h3 class="case-title">23 lancements produit SaaS · France &amp; APAC</h3>
+          <p class="case-body">Positionnement, messaging et coordination Produit/Sales/CSM sur 23 features en 7 mois. Séquences CRM et automation HubSpot construites de zéro.</p>
+          <p class="case-meta">Upfluence · Lyon · 2024</p>
+        </div>
+        <div class="metrics-block">
+          <div class="metric">
+            <span class="metric__value" data-value="160" data-prefix="€" data-suffix="K">€160K</span>
+            <p class="metric__label">Revenu trimestriel</p>
+            <p class="metric__sub">+12 %, 73 clients</p>
+          </div>
+          <div class="metric">
+            <span class="metric__value" data-value="480">480</span>
+            <p class="metric__label">Leads qualifiés</p>
+            <p class="metric__sub">+7 % France &amp; DACH</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="ornament" aria-hidden="true"><span class="ornament__line"></span><span class="ornament__dot"></span><span class="ornament__line"></span></div>
+
+<!-- EXPÉRIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2 class="section-heading">Expérience.</h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <span class="tl-date">Oct 2025 – Présent</span>
+        <div>
+          <p class="tl-role">Consultant GTM &amp; Product Marketing</p>
+          <p class="tl-company">Emergence Software · Paris</p>
+          <p class="tl-body">GTM playbooks, positionnement ICP, dashboards KPI, 4 clients SaaS B2B.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <span class="tl-date">Fév – Mai 2025</span>
+        <div>
+          <p class="tl-role">Associate Digital Marketing Manager</p>
+          <p class="tl-company">Global Blue · Paris</p>
+          <p class="tl-body">Campagnes GTM EMEA, ABM grands comptes, nurturing lifecycle, reporting funnel.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <span class="tl-date">Mars – Oct 2024</span>
+        <div>
+          <p class="tl-role">Associate Product Marketing Manager</p>
+          <p class="tl-company">Upfluence · Lyon</p>
+          <p class="tl-body">23 lancements produit, CRM HubSpot, contenu enablement, leads France &amp; DACH.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <span class="tl-date">Avr 2019 – Fév 2023</span>
+        <div>
+          <p class="tl-role">Product &amp; Growth Marketing Manager</p>
+          <p class="tl-company">ARTH · New Delhi</p>
+          <p class="tl-body">GTM climate-tech, brand reach étendu à 200 km² en 11 mois, London Business School Real Innovation Award.</p>
+        </div>
+      </div>
+    </div>
+    <p class="reveal" style="text-align:center;font-size:13px;color:var(--text-dark-faint);margin-top:var(--s-5);">MSc Marketing Management · Grenoble École de Management · 2024</p>
+  </div>
+</section>
+
+<div class="ornament" aria-hidden="true"><span class="ornament__line"></span><span class="ornament__dot"></span><span class="ornament__line"></span></div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="reveal">
+      <p class="cta-lead">Prêt à</p>
+      <div class="cta-rotating-row" aria-live="polite">
+        <span class="cta-word" id="cw0">construire.</span>
+        <span class="cta-word" id="cw1">piloter.</span>
+        <span class="cta-word" id="cw2">structurer.</span>
+        <span class="cta-word" id="cw3">accélérer.</span>
+      </div>
+    </div>
+    <p class="cta-sub reveal" data-delay="1">
+      J'ai piloté des campagnes multicanales, aligné Sales et Produit, et construit des funnels qui convertissent. Chez Sogelink, je ferais ça à l'échelle du Groupe.
+    </p>
+    <div class="cta-buttons reveal" data-delay="2">
+      <a href="#" id="emailLink" class="btn-primary">Envoyer un email</a>
+      <a href="https://linkedin.com/in/parichit" target="_blank" rel="noopener" class="btn-outline">LinkedIn →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-row">
+    <span>Parichit Sharma</span>
+    <span class="footer-dot" aria-hidden="true"></span>
+    <a href="tel:+33752983575">+33 7 52 98 35 75</a>
+    <span class="footer-dot" aria-hidden="true"></span>
+    <span>Lyon, France</span>
+    <span class="footer-dot" aria-hidden="true"></span>
+    <span class="footer-auth">
+      <span class="auth-dot" aria-hidden="true"></span>
+      Autorisé à travailler en France · Aucun besoin de sponsorship
+    </span>
+  </div>
+</footer>
+
+<script>
+// Email
+(function(){
+  var u='sparichit6',d='gmail.com',el=document.getElementById('emailLink');
+  if(el) el.href='mailto:'+u+'@'+d;
+})();
+
+// Theme toggle
+var html=document.documentElement,btn=document.getElementById('themeToggle'),label=document.getElementById('themeLabel');
+function updateLabel(){ if(label) label.textContent=html.getAttribute('data-theme')==='dark'?'Mode clair':'Mode sombre'; }
+updateLabel();
+if(btn) btn.addEventListener('click',function(){ var c=html.getAttribute('data-theme'); html.setAttribute('data-theme',c==='dark'?'light':'dark'); updateLabel(); });
+
+// Scroll progress
+var bar=document.getElementById('scrollProgress');
+window.addEventListener('scroll',function(){
+  if(!bar) return;
+  var pct=window.scrollY/(document.documentElement.scrollHeight-window.innerHeight);
+  bar.style.width=(pct*100).toFixed(2)+'%';
+},{passive:true});
+
+// Reveal
+var revObs=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('visible'); revObs.unobserve(e.target); } });
+},{threshold:0.12,rootMargin:'0px 0px -50px 0px'});
+document.querySelectorAll('.reveal').forEach(function(el){ revObs.observe(el); });
+
+// Count-up
+function countUp(el){
+  var target=parseFloat(el.dataset.value),prefix=el.dataset.prefix||'',suffix=el.dataset.suffix||'';
+  var dur=1400,start=performance.now();
+  function step(now){
+    var t=Math.min((now-start)/dur,1),ease=1-Math.pow(1-t,3);
+    var val=Math.round(target*ease);
+    el.textContent=prefix+val.toLocaleString('fr-FR')+suffix;
+    if(t<1) requestAnimationFrame(step);
+    else el.textContent=prefix+target.toLocaleString('fr-FR')+suffix;
+  }
+  requestAnimationFrame(step);
+}
+var metObs=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if(e.isIntersecting){ countUp(e.target); metObs.unobserve(e.target); } });
+},{threshold:0.5});
+document.querySelectorAll('[data-value]').forEach(function(el){ metObs.observe(el); });
+
+// Nav active
+var secs=document.querySelectorAll('section[id]'),links=document.querySelectorAll('.nav-links a');
+var navObs=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if(e.isIntersecting) links.forEach(function(a){ a.classList.toggle('is-active',a.getAttribute('href')==='#'+e.target.id); }); });
+},{threshold:0.35});
+secs.forEach(function(s){ navObs.observe(s); });
+
+// Rotating words
+var words=document.querySelectorAll('.cta-word'),cur=0;
+if(words.length){ words[0].classList.add('is-active'); setInterval(function(){
+  words[cur].classList.remove('is-active'); words[cur].classList.add('is-past');
+  var prev=cur; cur=(cur+1)%words.length; words[cur].classList.add('is-active');
+  setTimeout(function(){ words[prev].classList.remove('is-past'); },600);
+},2400); }
+
+// Spotlight
+document.querySelectorAll('.cap-card,.finding-card,.comp-card').forEach(function(card){
+  card.addEventListener('mousemove',function(e){
+    var r=card.getBoundingClientRect();
+    card.style.setProperty('--spot-x',(e.clientX-r.left)+'px');
+    card.style.setProperty('--spot-y',(e.clientY-r.top)+'px');
+  });
+});
+</script>
+</body>
+</html>
